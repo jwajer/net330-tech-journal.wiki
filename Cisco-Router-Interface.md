@@ -1,4 +1,4 @@
-#Packet Tracer Basics
+# Packet Tracer Basics
 The majority of the work that we have done so far has been in Cisco Packet Tracer, which involves configuring Cisco routers in a virtual environment that simulates a real environment.
 
 Packet Tracer allows you to configure either through a GUI or through a command line style interface.  There are two configs for Cisco routers, the startup-config (the last config file saved) and running-config (the current running config file).  To save a running-config, run the command copy running-config startup-config, or copy run start.
