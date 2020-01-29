@@ -11,4 +11,4 @@ There are multiple command modes for Cisco routers, which are explained below.
 
 ## Topics
 * [[VLANs]]
-* [[Trunk Ports]]
+* [[Trunk and Access Ports]]
