@@ -12,3 +12,6 @@ There are multiple command modes for Cisco routers, which are explained below.
 ## Topics
 * [[VLANs]]
 * [[Trunk and Access Ports]]
+* [[DHCP]]
+* [[Static NAT]]
+* [[NAT and PAT]]
