@@ -10,3 +10,9 @@ DHCP can be setup in Packet Tracer just like in a real environment.  It isn't to
     * Set the last octet of the Start IP address as a multiple of 10
     * Ensure max users and subnet mask are accurate
     * Leave everything else as default
+5. Follow the below steps to get DHCP broadcast from user VLANs to the DHCP server
+    * On router, type config t, interface vlan x
+    * ip helper-address DHCP-IP
+    * This will need to be repeated for each VLAN
+
+At this point, all devices properly configured with VLANs should be able to receive a DHCP address from the DHCP server and should be able to ping each other.
