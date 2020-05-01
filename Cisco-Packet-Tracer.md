@@ -15,3 +15,5 @@ There are multiple command modes for Cisco routers, which are explained below.
 * [[DHCP]]
 * [[Static NAT]]
 * [[NAT and PAT]]
+* [[OSPF]]
+* [[BGP]]
