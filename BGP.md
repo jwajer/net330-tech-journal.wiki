@@ -1,1 +1,5 @@
-BGP, or Border Gateway Protocol, is the Exterior Gateway Protocol that's used on the Internet.  BGP exchanges routing and reachability information among autonomous systems (AS) on the Internet, and is classified as a path vector protocol.  BGP is also used by some massive organizations as an IGP.  BGP is organized by using Autonomous System Numbers, a unique one is given to each AS to be used in BGP routing.  The IANA handles AS number assignments.
+BGP, or Border Gateway Protocol, is the Exterior Gateway Protocol that's used on the Internet.  BGP exchanges routing and reachability information among autonomous systems (AS) on the Internet, and is classified as a path vector protocol.  BGP is also used by some massive organizations as an IGP.  BGP is organized by using Autonomous System Numbers, a unique one is given to each AS to be used in BGP routing.  The IANA handles AS number assignments.  BGP neighbors, called peers, are established via manual configuration between routers, which creates a TCP session on port 179 that sends a 19-byte keep alive message every minute to keep the connection.  The steps to configure BGP in Packet Tracer are below.
+
+* router bgp AS_NUMBER_for_ROUTER
+* In config-router: neighbor ip_of_peer remote-as as_number_of_peer
+* In config-router: network NETWORK-ADDRESS mask SUBNET-MASK
